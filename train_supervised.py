@@ -1,12 +1,6 @@
-"""
-Supervised baseline training on CIFAR-10 from scratch.
-
-HW2 requirement:
-- Same CIFAR-adapted ResNet-18 backbone as SSL, but trained end-to-end with labels.
-- Classifier head maps 512-d features -> 10 classes.
-
-This is the direct comparison point for the SSL+linear-probe test accuracy.
-"""
+# 
+# Supervised baseline training on CIFAR-10 from scratch.
+# 
 
 from __future__ import annotations
 

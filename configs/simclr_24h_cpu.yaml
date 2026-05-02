@@ -1,3 +1,7 @@
+# 
+# SimCLR configuration for CIFAR-10 with 24h CPU profile.
+# 
+
 experiment_name: simclr_cifar10_24h_cpu
 seed: 42
 device: auto
@@ -23,7 +27,7 @@ knn_monitor:
   eval_every_n_epochs: 10
 
 linear_probe:
-  # LP as fixed at 100 epochs.
+  # LP as fixed at 100 epochs
  
   epochs: 100
   batch_size: 128

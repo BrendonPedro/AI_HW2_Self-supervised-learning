@@ -1,11 +1,6 @@
-"""
-Summarize results after SSL / LP / supervised runs.
-
-Reads JSON logs produced by training scripts and prints a compact comparison.
-Also writes `outputs/logs/evaluation_summary.json` for reporting convenience.
-
-Note: This script does not re-run evaluation; it aggregates logged metrics.
-"""
+# 
+# Summarize results after SSL / LP / supervised runs.
+# 
 
 from __future__ import annotations
 

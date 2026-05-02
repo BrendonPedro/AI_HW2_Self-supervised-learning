@@ -1,18 +1,6 @@
-"""
-SimCLR self-supervised pretraining on CIFAR-10.
-
-HW2 alignment notes:
-- Backbone is a CIFAR-modified ResNet-18 (see `src/models.py`): smaller stem conv + no early maxpool.
-- Two augmented views per image are trained with NT-Xent on projector outputs `z`.
-- After training, linear probing should use encoder outputs `h` (512-d), not `z` (see `linear_probe.py`).
-- This script logs:
-  - mean NT-Xent loss per epoch
-  - periodic kNN monitoring accuracy on encoder features (assignment suggestion)
-
-Artifacts:
-- Checkpoints: `outputs/checkpoints/ssl_last.pt` and `outputs/checkpoints/ssl_best.pt` (best kNN)
-- JSON log: `outputs/logs/ssl_train_log.json`
-"""
+# 
+# SimCLR self-supervised pretraining on CIFAR-10.
+# 
 
 from __future__ import annotations
 

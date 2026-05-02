@@ -1,15 +1,6 @@
-"""
-Generate report figures (PNG) from the JSON logs in `outputs/logs/`.
-
-This is not part of the core training algorithm, but it is useful for the PDF:
-- SSL loss curve
-- kNN monitor curve
-- LP and supervised train/test curves
-- A simple bar chart comparing best metrics
-
-Run:
-  python plot_results.py
-"""
+# 
+# Generate report figures (PNG) from the JSON logs in `outputs/logs/`.
+# 
 
 from __future__ import annotations
 

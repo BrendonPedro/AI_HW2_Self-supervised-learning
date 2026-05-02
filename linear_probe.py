@@ -1,14 +1,6 @@
-"""
-Linear evaluation (linear probing) on top of a frozen SSL encoder.
-
-HW2 protocol:
-- Freeze the ResNet-18 encoder completely.
-- Train only a linear classifier on encoder features `h` (512-d).
-- This matches "throw away the projector" for evaluation: we never use projector outputs here.
-
-Typical command:
-  python linear_probe.py --config <yaml> --ssl-checkpoint outputs/checkpoints/ssl_best.pt
-"""
+# 
+# Linear evaluation (linear probing) on top of a frozen SSL encoder.
+# 
 
 from __future__ import annotations
 

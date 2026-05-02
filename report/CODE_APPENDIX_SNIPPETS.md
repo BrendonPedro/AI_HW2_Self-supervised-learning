@@ -1,8 +1,6 @@
 ## Appendix: Code Listing
 
-The following are the key parts of the code used in this project. The full pipeline was implemented in Python using PyTorch / torchvision, with assistance from the Cursor AI code editor (Anysphere Inc.), which helped generate and debug training scripts; all runs were executed and checked by the author.
-
-The canonical configuration for the reported CPU-time budget experiments is:
+The configuration for the reported CPU-time budget experiments is:
 
 `configs/simclr_24h_cpu.yaml`
 

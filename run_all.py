@@ -1,9 +1,6 @@
-"""
-Convenience runner: SSL pretrain -> linear probe -> supervised -> evaluate -> plot figures.
-
-This is optional (the assignment can be completed by running the scripts individually),
-but it makes reproduction easier for your report/code appendix.
-"""
+# 
+# Convenience runner: SSL pretrain -> linear probe -> supervised -> evaluate -> plot figures.
+# 
 
 from __future__ import annotations
 
