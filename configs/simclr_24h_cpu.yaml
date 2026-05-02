@@ -23,8 +23,8 @@ knn_monitor:
   eval_every_n_epochs: 10
 
 linear_probe:
-  # Assignment handout labels LP as fixed at 100 epochs.
-  # Keep this unchanged for stronger protocol compliance.
+  # LP as fixed at 100 epochs.
+ 
   epochs: 100
   batch_size: 128
   optimizer: adam
