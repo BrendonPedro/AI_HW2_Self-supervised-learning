@@ -1,0 +1,43 @@
+experiment_name: simclr_cifar10_baseline
+seed: 42
+device: auto
+
+data:
+  dataset: cifar10
+  data_root: ./data
+  image_size: 32
+  num_workers: 4
+
+ssl:
+  epochs: 200
+  batch_size: 128
+  optimizer: adam
+  learning_rate: 3.0e-4
+  weight_decay: 1.0e-6
+  temperature: 0.5
+  projector_dims: [512, 512, 128]
+
+knn_monitor:
+  enabled: true
+  k: 20
+  eval_every_n_epochs: 5
+
+linear_probe:
+  epochs: 100
+  batch_size: 128
+  optimizer: adam
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-6
+
+supervised:
+  epochs: 200
+  batch_size: 128
+  optimizer: adam
+  learning_rate: 3.0e-4
+  weight_decay: 1.0e-6
+
+paths:
+  outputs_dir: outputs
+  checkpoints_dir: outputs/checkpoints
+  logs_dir: outputs/logs
+  figures_dir: outputs/figures

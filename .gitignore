@@ -1,0 +1,14 @@
+# Raw download (too large for GitHub; re-download or extract locally)
+data/cifar-10-python.tar.gz
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+outputs/checkpoints/
+outputs/logs/
+outputs/figures/
+*.pt
+*.pth
+*.ckpt
